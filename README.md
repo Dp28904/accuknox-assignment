@@ -14,10 +14,10 @@
 Each folder has its own README with how to run it, design notes and **assumptions**.
 
 ## Assignment 2 – LLM / AI questions
-[`assignment2/`](assignment2) — _in progress_
+[`assignment2/answers.md`](assignment2/answers.md): self-rating, LLM chatbot architecture, vector databases (with a worked choice for a defined problem).
 
 ## Assignment 3 – Project I'm proud of
-_link to be added_
+**[RAG Guard](https://github.com/Dp28904/rag-guard)**: a RAG chatbot with layered defenses against prompt injection, indirect injection through poisoned documents, and sensitive data leakage, evaluated against a real open-source LLM.
 
 ## Setup
 ```bash
