@@ -1,0 +1,16 @@
+{
+  "class": "B.E. Computer Engineering - Semester 7",
+  "exam": "Mid-term",
+  "students": [
+    {"id": 1, "name": "Aarav Shah",    "scores": {"Maths": 78, "Physics": 82, "Programming": 91}},
+    {"id": 2, "name": "Diya Patel",    "scores": {"Maths": 92, "Physics": 88, "Programming": 95}},
+    {"id": 3, "name": "Kabir Mehta",   "scores": {"Maths": 65, "Physics": 70, "Programming": 74}},
+    {"id": 4, "name": "Ananya Iyer",   "scores": {"Maths": 85, "Physics": 79, "Programming": 88}},
+    {"id": 5, "name": "Rohan Desai",   "scores": {"Maths": 58, "Physics": 61, "Programming": 69}},
+    {"id": 6, "name": "Isha Joshi",    "scores": {"Maths": 74, "Physics": 90, "Programming": 81}},
+    {"id": 7, "name": "Vihaan Rao",    "scores": {"Maths": 96, "Physics": 93, "Programming": 89}},
+    {"id": 8, "name": "Meera Nair",    "scores": {"Maths": 81, "Physics": 76, "Programming": 84}},
+    {"id": 9, "name": "Arjun Verma",   "scores": {"Maths": 69, "Physics": "absent", "Programming": 72}},
+    {"id": 10, "name": "Sara Khan",    "scores": {"Maths": 88, "Physics": 84, "Programming": 105}}
+  ]
+}

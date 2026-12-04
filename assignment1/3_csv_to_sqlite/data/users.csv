@@ -1,0 +1,12 @@
+name,email
+Aarav Shah,aarav.shah@example.com
+Diya Patel,Diya.Patel@Example.com
+Kabir Mehta,kabir.mehta@example.com
+Ananya Iyer,ananya.iyer@example.org
+Rohan Desai,rohan.desai@example.com
+  Isha Joshi  ,  isha.joshi@example.com
+Vihaan Rao,not-an-email
+,meera.nair@example.com
+Arjun Verma,
+Sara Khan,diya.patel@example.com
+Robert'); DROP TABLE users;--,bobby@example.com
