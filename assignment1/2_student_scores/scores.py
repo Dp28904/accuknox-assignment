@@ -23,7 +23,7 @@ import requests  # noqa: E402
 from tabulate import tabulate  # noqa: E402
 
 DEFAULT_URL = (
-    "https://raw.githubusercontent.com/Dp28904/accuknox-assigment/main/"
+    "https://raw.githubusercontent.com/Dp28904/accuknox-assignment/main/"
     "assignment1/2_student_scores/data/scores.json"
 )
 REQUEST_TIMEOUT_SECONDS = 10
